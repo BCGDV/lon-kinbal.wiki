@@ -8,9 +8,11 @@ DVLV is influenced by:
 ## Code
 
 * https://github.com/superwerker/superwerker
+* https://dapr.io/
 
 ## Articles
 
 * https://www.thoughtworks.com/insights/blog/data-mesh-its-not-about-tech-its-about-ownership-and-communication
 * https://samnewman.io/blog/2015/04/07/microservices-for-greenfield/
 * https://martinfowler.com/bliki/MonolithFirst.html
+* https://medium.com/microservicegeeks/introduction-to-event-driven-architecture-e94ef442d824
