@@ -1,6 +1,6 @@
 # DV Launch Vehicle (DVLV)
 
-By delivering both the **build** and **runtime** stacks, DV brings unmatched velocity to engineering for our Corporate Partners without sacrificing security or scaling needs.
+By delivering both the **build** and **runtime** stacks, DV engineering deliver unmatched velocity to our Corporate Partners without sacrificing security or scaling needs.
 
 DV Launch Vehicle (DVLV) is a Platform Architecture tool for rapid and repeatable runtime deployment - with security and scale baked in.
 
