@@ -14,3 +14,4 @@
 * https://samnewman.io/blog/2015/04/07/microservices-for-greenfield/
 * https://martinfowler.com/bliki/MonolithFirst.html
 * https://medium.com/microservicegeeks/introduction-to-event-driven-architecture-e94ef442d824
+* https://www.thoughtworks.com/insights/articles/infrastructure-as-product
