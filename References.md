@@ -15,3 +15,7 @@
 * https://martinfowler.com/bliki/MonolithFirst.html
 * https://medium.com/microservicegeeks/introduction-to-event-driven-architecture-e94ef442d824
 * https://www.thoughtworks.com/insights/articles/infrastructure-as-product
+
+## Publications
+
+https://digital-platform.playbook.ee/
