@@ -18,4 +18,4 @@
 
 ## Publications
 
-https://digital-platform.playbook.ee/
+* https://digital-platform.playbook.ee/
