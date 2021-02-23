@@ -3,6 +3,7 @@
 3. DVLV is split into a core and add-ons structure to enable composition and remain open for extension.
 4. DVLV should provide the facility to create _n_ identical environments (e.g. staging, production).
 5. DVLV should provide the facility for a complete local developer environment matching deployed environments.
+6. DVLV should not prescribe architectural patterns but provide simple, clear routes to common patterns (monolith, microservices, persistence, events, caching etc.)
 
 ## Core
 
