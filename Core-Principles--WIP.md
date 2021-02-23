@@ -1,6 +1,6 @@
 1. In it's simplest form, DVLV provides infra to deploy docker containers to AWS
 2. DVLV aims to enable productivity whilst keeping out the way by having a small number of strong opinions.
-3. DVLV is split into a core and add-ons structure to provide to enable composition and remain open for extension.
+3. DVLV is split into a core and add-ons structure to enable composition and remain open for extension.
 4. DVLV should provide the facility to create n identical environments (e.g. staging, production).
 5. DVLV should provide the facility for a complete local developer environment matching deployed environments.
 
